@@ -1,0 +1,1 @@
+import{xt as e}from"./index-Cok8bTg0.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
