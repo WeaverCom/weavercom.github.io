@@ -1,0 +1,46 @@
+{
+  "format": "weaver.registry",
+  "version": 1,
+  "name": "Weaver community",
+  "packs": [
+    {
+      "id": "college-of-embers",
+      "name": "College of Embers (example homebrew)",
+      "version": "1.0.0",
+      "url": "college-of-embers-1.0.0.json",
+      "sha256": "82321aa96bee0889683f7ccbaf7367fe7724dc22a2c9dce2d7ad331fc145c563",
+      "license": "CC-BY-4.0",
+      "ruleset": "5e-2024",
+      "authors": [
+        "Weaver contributors"
+      ],
+      "description": "Example community pack. It adds one bard subclass that builds on the SRD Bard. Copy it as a template for your own packs."
+    },
+    {
+      "id": "table-starters",
+      "name": "Table Starters",
+      "version": "1.0.0",
+      "url": "table-starters-1.0.0.json",
+      "sha256": "b2f712fb0a6055a74094c0b16315691d512af0a532c317d2cea0cbc7a3b41544",
+      "license": "CC0-1.0",
+      "ruleset": "5e-2024",
+      "authors": [
+        "Weaver contributors"
+      ],
+      "description": "Random tables for any fantasy game: weather, names, pockets, rumours and days on the road. Roll them in a campaign, or copy one in the Workshop and make it yours."
+    },
+    {
+      "id": "tiny-heroes",
+      "name": "Tiny Heroes",
+      "version": "1.0.0",
+      "url": "tiny-heroes-1.0.0.json",
+      "sha256": "814f5476b5cecf7b6d60776b80a58b727191543be10023bc7cb65969c85dc421",
+      "license": "CC0-1.0",
+      "ruleset": "tiny-heroes",
+      "authors": [
+        "Weaver contributors"
+      ],
+      "description": "A small example game system that isn't D&D: three stats, 2d6 with result bands, a dice-pool fight, a roll-under dodge, health and luck tracks, perks with real effects, your own fields, levels and your own sheet pages. It keeps a few D&D habits (items, conditions, a dice tray) and drops the rest."
+    }
+  ]
+}
