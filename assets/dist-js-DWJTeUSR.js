@@ -1,0 +1,1 @@
+import{bi as e}from"./index-CMEEz6x-.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

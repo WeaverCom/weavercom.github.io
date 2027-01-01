@@ -1,0 +1,1 @@
+import{Vm as e,Xi as t,ch as n,dh as r}from"./index-CMEEz6x-.js";var i=r(n(),1),a=t();function o(t,n){return e(t).split(/(\{\w+\})/g).map((e,t)=>{let r=/^\{(\w+)\}$/.exec(e);return a.jsx(i.Fragment,{children:r&&r[1]in n?n[r[1]]:e},t)})}export{o as t};
